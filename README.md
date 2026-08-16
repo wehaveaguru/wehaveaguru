@@ -10,11 +10,6 @@
 
 I'm a sophomore at Chennai Institute of Technology, deeply interested in Machine Learning and Artificial Intelligence. AIML has always been my field of passion, and I'm constantly building my knowledge in this space with the goal of one day creating something that genuinely helps humanity.
 
-- 🔭 Currently working on projects that give me hands-on experience with ML frameworks and real-world AI applications
-- 🌱 Learning by building — I prefer understanding the underlying mechanics before reaching for abstractions
-- 💡 Passionate about using AI to make previously inaccessible systems more accessible to everyday people
-- 📫 Always open to connecting with fellow builders and ML enthusiasts
-
 ---
 
 ## 🛠️ Tech Stack
@@ -37,9 +32,6 @@ An AI-powered legal assistant that analyzes case files and generates structured 
 
 ### 📦 [Effision](https://github.com/)
 An AI-enriched product information manager that extracts, structures, and organizes product data intelligently.
-
-### 🛍️ [Thryft](https://github.com/)
-A mobile app for thrifting, reimagining how people discover and shop pre-loved fashion.
 
 ---
 
