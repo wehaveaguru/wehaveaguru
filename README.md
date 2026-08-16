@@ -38,7 +38,7 @@ An AI-enriched product information manager that extracts, structures, and organi
 ### 📫 Let's Connect
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gurunandhalala@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/guru-nandhalala-anbeeswaran)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/guru-nandhalala-anbeeswaran)
 
 *Feel free to reach out — always happy to talk ML, AI, and everything in between!*
 
