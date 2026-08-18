@@ -33,6 +33,11 @@ An AI-powered legal assistant that analyzes case files and generates structured 
 ### 📦 [Effision](https://github.com/)
 An AI-enriched product information manager that extracts, structures, and organizes product data intelligently.
 
+### 🤖 [Codebuddy](https://github.com/)
+A VSCode extension that helps developers code and also uses RAG systems for better performance.
+
+
+
 ---
 
 <div align="center">
